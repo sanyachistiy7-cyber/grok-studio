@@ -1,0 +1,4 @@
+# Error dumps and logs
+_*.txt
+launcher-*.txt
+*.log
